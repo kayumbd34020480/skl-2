@@ -1,0 +1,7 @@
+{
+  "name": "SKL COPY 2",
+  "description": "A comprehensive management web application for the SKL Tech Zone creator team (YouTube, TikTok, FB) to track attendance, work logs, and earnings.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
